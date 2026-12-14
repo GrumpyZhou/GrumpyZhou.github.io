@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qunjie Zhou</title>
+  <meta name="description" content="Qunjie Zhou — research scientist at NVIDIA working on feed-forward 3D/4D geometric perception.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="style.css?v=59">
+</head>
+<body>
+  <main class="me-pink cats-corners">
+    <div class="background-picker" id="background-picker" role="group" aria-label="Page background" hidden>
+      <span aria-hidden="true">Background</span>
+      <input type="radio" name="page-background" value="white" style="--swatch: var(--background-white)" aria-label="White" title="White" checked>
+      <input type="radio" name="page-background" value="ivory" style="--swatch: var(--background-ivory)" aria-label="Ivory" title="Ivory">
+      <input type="radio" name="page-background" value="mist" style="--swatch: var(--background-mist)" aria-label="Mist blue" title="Mist blue">
+      <input type="radio" name="page-background" value="sage" style="--swatch: var(--background-sage)" aria-label="Sage" title="Sage">
+      <input type="radio" name="page-background" value="blush" style="--swatch: var(--background-blush)" aria-label="Blush" title="Blush">
+    </div>
+    <header class="hero">
+      <div class="hero-text">
+      <h1>Qunjie Zhou<span class="zh" lang="zh-CN">周群洁</span></h1>
+      <p class="role"><b>AI Researcher</b></p>
+      <div class="bio">
+        <p>
+          Hi! I'm Qunjie. I'm interested in how machines can understand the physical world from video: perceiving
+          it in 3D, reconstructing how it moves, and eventually imagining it. Most of my research has been on the
+          perception side, from visual correspondences and camera localization to foundation models for 3D/4D
+          reconstruction. More recently, I've become interested in the potential of spatial AI for embodied
+          intelligence. In parallel, the emergence of AI agents is prompting me to reconsider which research
+          questions are most valuable to pursue and to explore the opportunities this shift creates.
+        </p>
+        <p>
+          I did my PhD at TUM, supervised by <a href="https://research.nvidia.com/labs/dvl/author/laura-leal-taixe/">Laura Leal-Taixé</a>
+          and mentored by <a href="https://tsattler.github.io/">Torsten Sattler</a>, and spent two internships at Meta Reality Labs in Zurich. Right after my PhD,
+          I joined NVIDIA’s <a href="https://research.nvidia.com/labs/sil/">Spatial Intelligence Lab</a> in Munich in 2023.
+          I moved to Shanghai in 2026 and now work on autonomous driving at NVIDIA.
+          I continue to set my own research direction, using AI agents to explore a wider range of ideas.
+        </p>
+      </div>
+      <nav class="links" aria-label="Profiles">
+        <a href="https://scholar.google.com/citations?user=d5DqmRoAAAAJ&hl=en" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        <a href="https://github.com/GrumpyZhou" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/qunjie-zhou-4b298b153" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" id="email" data-u="jennyzqj00" data-d="gmail.com" role="button" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <span id="email-text" class="email-text" hidden></span>
+      </nav>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="media/portrait.jpg?v=5" alt="Portrait of Qunjie Zhou">
+        <img class="cat cat-sleep" src="media/cat-sleep.webp" alt="" aria-hidden="true" width="320" height="273" title="冰雪">
+        <img class="cat cat-roll" src="media/cat-roll.webp" alt="" aria-hidden="true" width="320" height="270" title="牛奶">
+      </div>
+    </header>
+
+    <section id="journey" aria-label="Education and experience">
+      <ol class="journey">
+        <li class="jn edu">
+          <span class="jn-years">2011 – 15</span>
+          <span class="jn-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+          <span class="jn-org">ECUST &amp; FH Lübeck</span>
+          <span class="jn-role">B.Sc., double degree</span><span class="jn-note">Electrical Engineering &amp; Automation · Information Technology</span>
+        </li>
+        <li class="jn edu tum">
+          <span class="jn-years">2015 – 18</span>
+          <span class="jn-icon"><svg class="wide" viewBox="0 0 73 38" role="img" aria-label="TUM"><path d="M28 0v31h8V0h37v38h-7V7h-8v31h-7V7h-8v31H21V7h-7v31H7V7H0V0h28z"/></svg></span>
+          <span class="jn-org">TU Munich</span>
+          <span class="jn-role">M.Sc. Informatics</span>
+        </li>
+        <li class="jn edu tum">
+          <span class="jn-years">2018 – 23</span>
+          <span class="jn-icon"><svg class="wide" viewBox="0 0 73 38" role="img" aria-label="TUM"><path d="M28 0v31h8V0h37v38h-7V7h-8v31h-7V7h-8v31H21V7h-7v31H7V7H0V0h28z"/></svg></span>
+          <span class="jn-org">TU Munich</span>
+          <span class="jn-role">Ph.D., <em class="honor">summa cum laude</em></span><span class="jn-note">Dynamic Vision and Learning Group</span>
+        </li>
+        <li class="jn work meta">
+          <span class="jn-years">2021</span>
+          <span class="jn-icon"><svg viewBox="0 0 24 24" role="img" aria-label="Meta"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg></span>
+          <span class="jn-org">Meta Reality Labs</span>
+          <span class="jn-role">Research Engineer Intern</span><span class="jn-note">Zurich</span>
+        </li>
+        <li class="jn work meta">
+          <span class="jn-years">2022</span>
+          <span class="jn-icon"><svg viewBox="0 0 24 24" role="img" aria-label="Meta"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg></span>
+          <span class="jn-org">Meta Reality Labs</span>
+          <span class="jn-role">Research Scientist Intern</span><span class="jn-note">Zurich</span>
+        </li>
+        <li class="jn work nvidia">
+          <span class="jn-years">2023 – 2026</span>
+          <span class="jn-icon"><svg viewBox="0 0 24 24" role="img" aria-label="NVIDIA"><path d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z"/></svg></span>
+          <span class="jn-org">NVIDIA</span>
+          <span class="jn-role">Research Scientist</span><span class="jn-note">Spatial Intelligence Lab · Munich</span>
+        </li>
+        <li class="jn work nvidia now">
+          <span class="jn-years">2026 – now</span>
+          <span class="jn-icon"><svg viewBox="0 0 24 24" role="img" aria-label="NVIDIA"><path d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z"/></svg></span>
+          <span class="jn-org">NVIDIA</span>
+          <span class="jn-role">Senior System Engineer</span><span class="jn-note">Automotive · Shanghai</span>
+        </li>
+      </ol>
+    </section>
+
+    <section id="research">
+      <h2>Research Topics</h2>
+      <div class="topics">
+        <a class="topic-card" href="#publications" data-filter="recon" style="--topic: #3f5bd9">
+          <span class="topic-media"><span class="clips dark-clip" data-clips><video muted playsinline preload="none" poster="media/foundation4d_1.jpg?v=4" data-src="media/foundation4d_1.mp4?v=4" data-label=""></video><video muted playsinline preload="none" poster="media/foundation4d_2.jpg?v=4" data-src="media/foundation4d_2.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></span>
+          <span class="topic-body">
+            <span class="topic-name"><span class="topic-dot"></span>3D/4D Foundation Models</span>
+            <span class="topic-text">Feed-forward models that recover scene geometry, camera motion and dynamics from images and video, at scale.</span>
+          </span>
+        </a>
+        <a class="topic-card" href="#publications" data-filter="gen" style="--topic: #e0662f">
+          <span class="topic-media"><span class="clips" data-clips><video muted playsinline preload="none" poster="media/lucidlyra_1.jpg?v=4" data-src="media/lucidlyra_1.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></span>
+          <span class="topic-body">
+            <span class="topic-name"><span class="topic-dot"></span>Generative Reconstruction</span>
+            <span class="topic-text">Video generative models as reconstruction engines: lifting a single image into a queryable 3D scene with semantics and instances, and re-rendering captured events from new viewpoints and times.</span>
+          </span>
+        </a>
+        <a class="topic-card" href="#publications" data-filter="match" style="--topic: #0f9d8a">
+          <span class="topic-media"><span class="clips" data-clips><video muted playsinline preload="none" poster="media/matcha_1.jpg?v=4" data-src="media/matcha_1.mp4?v=4" data-label="Temporal matching"></video><video muted playsinline preload="none" poster="media/matcha_2.jpg?v=4" data-src="media/matcha_2.mp4?v=4" data-label="Semantic matching"></video><video muted playsinline preload="none" poster="media/matcha_3.jpg?v=4" data-src="media/matcha_3.mp4?v=4" data-label="Geometric matching"></video><span class="clip-label"></span></span></span>
+          <span class="topic-body">
+            <span class="topic-name"><span class="topic-dot"></span>Visual Matching & Localization</span>
+            <span class="topic-text">Correspondence learning and camera localization across viewpoints, modalities and scene representations.</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section id="publications" style="--recon: #3f5bd9; --gen: #e0662f; --match: #0f9d8a;">
+      <div class="section-head">
+        <h2>Publications</h2>
+        <div class="filters" role="group" aria-label="Filter by research direction">
+          <button type="button" data-filter="all" aria-pressed="true">All <span>18</span></button>
+          <button type="button" data-filter="recon" aria-pressed="false" style="--topic: #3f5bd9"><i></i>3D/4D Foundation Models <span>8</span></button>
+          <button type="button" data-filter="gen" aria-pressed="false" style="--topic: #e0662f"><i></i>Generative Reconstruction <span>1</span></button>
+          <button type="button" data-filter="match" aria-pressed="false" style="--topic: #0f9d8a"><i></i>Visual Matching & Localization <span>9</span></button>
+        </div>
+      </div>
+      <ol class="pub-timeline">
+        <li class="tl-year" data-year="2026">
+          <div class="tl-yearlabel"><span>2026</span></div>
+          <ol class="tl-items">
+            <li class="tl-item" id="dejaview" data-topic="recon">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">NeurIPS</span><span class="award">Oral</span></div>
+              <a class="thumb" href="https://research.nvidia.com/labs/dvl/projects/dvlt/"><span class="clips" data-clips><video muted playsinline preload="none" poster="media/dejaview_1.jpg?v=4" data-src="media/dejaview_1.mp4?v=4" data-label=""></video><video muted playsinline preload="none" poster="media/dejaview_2.jpg?v=4" data-src="media/dejaview_2.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></a>
+              <div class="tl-body">
+                <h3>Déjà View: Looping Transformers for Multi-View 3D Reconstruction</h3>
+                <p class="authors">Alessandro Burzio<sup>*</sup>, Tobias Fischer<sup>*</sup>, Sven Elflein, <b>Qunjie Zhou</b>, Riccardo de Lutio, Jiawei Ren, Jiahui Huang, Shengyu Huang, Marc Pollefeys, Laura Leal-Taixé, Zan Gojcic<sup>†</sup>, Haithem Turki<sup>†</sup></p>
+                <p class="tagline">A small looped transformer that trades inference compute for reconstruction accuracy.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2605.30215">Paper</a><a href="https://research.nvidia.com/labs/dvl/projects/dvlt/">Project</a><a href="https://github.com/nv-tlabs/dvlt">Code</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="foundation4d" data-topic="recon">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">NVIDIA Tech Report</span></div>
+              <a class="thumb" href="https://research.nvidia.com/labs/sil/projects/foundation4d/"><span class="clips dark-clip" data-clips><video muted playsinline preload="none" poster="media/foundation4d_1.jpg?v=4" data-src="media/foundation4d_1.mp4?v=4" data-label=""></video><video muted playsinline preload="none" poster="media/foundation4d_2.jpg?v=4" data-src="media/foundation4d_2.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></a>
+              <div class="tl-body">
+                <h3>Foundation4D: Towards a Unified Perception and Reconstruction Model for Autonomous Vehicles</h3>
+                <p class="authors">NVIDIA (full author list in the paper), including <b>Qunjie Zhou</b></p>
+                <p class="tagline">One model turns multi-camera driving video into geometry, 3D objects and occupancy.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2610.30340">Paper</a><a href="https://research.nvidia.com/labs/sil/projects/foundation4d/">Project</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="lucidlyra" data-topic="gen">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">arXiv</span></div>
+              <a class="thumb" href="https://research.nvidia.com/labs/sil/projects/lucidlyra/"><span class="clips" data-clips><video muted playsinline preload="none" poster="media/lucidlyra_1.jpg?v=4" data-src="media/lucidlyra_1.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></a>
+              <div class="tl-body">
+                <h3>LucidLyra: Feed-Forward Generative 3D Scene Reconstruction and Joint Understanding via Multi-Task Distillation</h3>
+                <p class="authors">Oliver Hahn, Rodrigo Marcuzzi, Sangeetha Grama Srinivasan, Alessandro Burzio, Sherwin Bahmani, Jiahui Huang, Stefan Roth, Shengyu Huang, <b>Qunjie Zhou</b>, Laura Leal-Taixé</p>
+                <p class="tagline">Turns a single image into a queryable 3D Gaussian scene with semantics and instances.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2610.40495">Paper</a><a href="https://research.nvidia.com/labs/sil/projects/lucidlyra/">Project</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="metrictrail" data-topic="recon">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">arXiv</span></div>
+              <a class="thumb" href="https://research.nvidia.com/labs/sil/projects/metrictrail/"><span class="clips dark-clip" data-clips><video muted playsinline preload="none" poster="media/metrictrail_1.jpg?v=4" data-src="media/metrictrail_1.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></a>
+              <div class="tl-body">
+                <h3>MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction</h3>
+                <p class="authors">Jingnan Gao, Jiahui Huang, Sven Elflein, Jianhao Zheng, Bingxin Ke, Xiaokang Yang, Yichao Yan, Laura Leal-Taixé, <b>Qunjie Zhou</b>, Jiawei Ren<sup>†</sup>, Shengyu Huang<sup>†</sup></p>
+                <p class="tagline">Streaming long-video 3D reconstruction from metric depth and local optimization.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2611.07555">Paper</a><a href="https://research.nvidia.com/labs/sil/projects/metrictrail/">Project</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="vggt3" data-topic="recon">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">CVPR</span></div>
+              <a class="thumb" href="https://research.nvidia.com/labs/dvl/projects/vgg-ttt/"><span class="clips" data-clips><video muted playsinline preload="none" poster="media/vggt3_1.jpg?v=4" data-src="media/vggt3_1.mp4?v=4" data-label=""></video><video muted playsinline preload="none" poster="media/vggt3_2.jpg?v=4" data-src="media/vggt3_2.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></a>
+              <div class="tl-body">
+                <h3>VGG-T<sup>3</sup>: Offline Feed-Forward 3D Reconstruction at Scale</h3>
+                <p class="authors">Sven Elflein, Ruilong Li, Sérgio Agostinho, Zan Gojcic, Laura Leal-Taixé, <b>Qunjie Zhou</b>, Aljoša Ošep</p>
+                <p class="tagline">Test-time training lets feed-forward reconstruction scale linearly to thousands of images.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2602.23361">Paper</a><a href="https://research.nvidia.com/labs/dvl/projects/vgg-ttt/">Project</a><a href="https://github.com/nv-dvl/vgg-ttt">Code</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="capa" data-topic="recon">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">TMLR</span></div>
+              <a class="thumb" href="https://research.nvidia.com/labs/dvl/projects/capa/"><span class="clips" data-clips><video muted playsinline preload="none" poster="media/capa_1.jpg?v=4" data-src="media/capa_1.mp4?v=4" data-label=""></video><video muted playsinline preload="none" poster="media/capa_2.jpg?v=4" data-src="media/capa_2.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></a>
+              <div class="tl-body">
+                <h3>CAPA: Depth Completion as Parameter-Efficient Test-Time Adaptation</h3>
+                <p class="authors">Bingxin Ke, <b>Qunjie Zhou</b>, Jiahui Huang, Xuanchi Ren, Tianchang Shen, Konrad Schindler, Laura Leal-Taixé, Shengyu Huang</p>
+                <p class="tagline">Adapts frozen depth foundation models at test time using sparse geometric cues.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2602.14751">Paper</a><a href="https://research.nvidia.com/labs/dvl/projects/capa/">Project</a><a href="https://github.com/nv-dvl/capa">Code</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="slguide" data-topic="match">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">IJCV</span></div>
+              <a class="thumb" href="https://arxiv.org/abs/2504.17636"><img src="media/slguide.jpg" alt="" loading="lazy"></a>
+              <div class="tl-body">
+                <h3>A Guide to Structureless Visual Localization</h3>
+                <p class="authors">Vojtěch Panek, <b>Qunjie Zhou</b>, Yaqing Ding, Sérgio Agostinho, Zuzana Kukelova, Torsten Sattler, Laura Leal-Taixé</p>
+                <p class="tagline">A survey and benchmark of localization without a 3D scene map.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2504.17636">Paper</a></p>
+              </div>
+            </li>
+          </ol>
+        </li>
+        <li class="tl-year" data-year="2025">
+          <div class="tl-yearlabel"><span>2025</span></div>
+          <ol class="tl-items">
+            <li class="tl-item" id="vipe" data-topic="recon">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">NVIDIA Tech Report</span></div>
+              <a class="thumb" href="https://research.nvidia.com/labs/toronto-ai/vipe/"><span class="clips" data-clips><video muted playsinline preload="none" poster="media/vipe_1.jpg?v=4" data-src="media/vipe_1.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></a>
+              <div class="tl-body">
+                <h3>ViPE: Video Pose Engine for 3D Geometric Perception</h3>
+                <p class="authors">Jiahui Huang, <b>Qunjie Zhou</b>, Hesam Rabeti, Aleksandr Korovko, Huan Ling, Xuanchi Ren, Tianchang Shen, Jun Gao, Dmitry Slepichev, Chen-Hsuan Lin, Jiawei Ren, Kevin Xie, Joydeep Biswas, Laura Leal-Taixé, Sanja Fidler</p>
+                <p class="tagline">Annotates any video with camera poses, intrinsics and dense metric depth.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2508.10934">Paper</a><a href="https://research.nvidia.com/labs/toronto-ai/vipe/">Project</a><a href="https://github.com/nv-tlabs/vipe">Code</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="light3r" data-topic="recon">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">CVPR</span><span class="award">Highlight</span></div>
+              <a class="thumb" href="https://selflein.github.io/Light3R/"><img src="media/light3r.jpg" alt="" loading="lazy"></a>
+              <div class="tl-body">
+                <h3>Light3R-SfM: Towards Feed-forward Structure-from-Motion</h3>
+                <p class="authors">Sven Elflein, <b>Qunjie Zhou</b>, Sérgio Agostinho, Laura Leal-Taixé</p>
+                <p class="tagline">End-to-end learnable SfM that reconstructs large image collections in seconds.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2501.14914">Paper</a><a href="https://selflein.github.io/Light3R/">Project</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="matcha" data-topic="match">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">CVPR</span><span class="award">Highlight</span></div>
+              <a class="thumb" href="https://feixue94.github.io/matcha-project/"><span class="clips" data-clips><video muted playsinline preload="none" poster="media/matcha_1.jpg?v=4" data-src="media/matcha_1.mp4?v=4" data-label="Temporal matching"></video><video muted playsinline preload="none" poster="media/matcha_2.jpg?v=4" data-src="media/matcha_2.mp4?v=4" data-label="Semantic matching"></video><video muted playsinline preload="none" poster="media/matcha_3.jpg?v=4" data-src="media/matcha_3.mp4?v=4" data-label="Geometric matching"></video><span class="clip-label"></span></span></a>
+              <div class="tl-body">
+                <h3>MATCHA: Towards Matching Anything</h3>
+                <p class="authors">Fei Xue, Sven Elflein, Laura Leal-Taixé, <b>Qunjie Zhou</b></p>
+                <p class="tagline">One unified feature for geometric, semantic and temporal correspondence.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2501.14945">Paper</a><a href="https://feixue94.github.io/matcha-project/">Project</a><a href="https://github.com/feixue94/matcha">Code</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="dynomo" data-topic="recon">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">3DV</span></div>
+              <a class="thumb" href="https://jennyseidenschwarz.github.io/DynOMo.github.io/"><span class="clips" data-clips><video muted playsinline preload="none" poster="media/dynomo_1.jpg?v=4" data-src="media/dynomo_1.mp4?v=4" data-label=""></video><span class="clip-label"></span></span></a>
+              <div class="tl-body">
+                <h3>DynOMo: Online Point Tracking by Dynamic Online Monocular Gaussian Reconstruction</h3>
+                <p class="authors">Jenny Seidenschwarz, <b>Qunjie Zhou</b>, Bardienus P. Duisterhof, Deva Ramanan, Laura Leal-Taixé</p>
+                <p class="tagline">Online point tracking by reconstructing dynamic scenes with Gaussians.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2409.02104">Paper</a><a href="https://jennyseidenschwarz.github.io/DynOMo.github.io/">Project</a><a href="https://github.com/dvl-tum/DynOMo">Code</a></p>
+              </div>
+            </li>
+          </ol>
+        </li>
+        <li class="tl-year" data-year="2024">
+          <div class="tl-yearlabel"><span>2024</span></div>
+          <ol class="tl-items">
+            <li class="tl-item" id="nerfmatch" data-topic="match">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">ECCV</span></div>
+              <a class="thumb" href="https://nerfmatch.github.io/"><img src="media/nerfmatch.jpg?v=2" alt="" loading="lazy"></a>
+              <div class="tl-body">
+                <h3>The NeRFect Match: Exploring NeRF Features for Visual Localization</h3>
+                <p class="authors"><b>Qunjie Zhou<sup>*</sup></b>, Maxim Maximov<sup>*</sup>, Or Litany, Laura Leal-Taixé</p>
+                <p class="tagline">Matches query images against NeRF's internal features for accurate localization.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2403.09577">Paper</a><a href="https://nerfmatch.github.io/">Project</a><a href="https://github.com/nv-dvl/nerfmatch">Code</a></p>
+              </div>
+            </li>
+          </ol>
+        </li>
+        <li class="tl-year" data-year="2022">
+          <div class="tl-yearlabel"><span>2022</span></div>
+          <ol class="tl-items">
+            <li class="tl-item" id="gomatch" data-topic="match">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">ECCV</span></div>
+              <a class="thumb" href="https://arxiv.org/abs/2203.12979"><img src="media/gomatch.jpg" alt="" loading="lazy"></a>
+              <div class="tl-body">
+                <h3>Is Geometry Enough for Matching in Visual Localization?</h3>
+                <p class="authors"><b>Qunjie Zhou<sup>*</sup></b>, Sérgio Agostinho<sup>*</sup>, Aljoša Ošep, Laura Leal-Taixé</p>
+                <p class="tagline">Localizes by matching keypoints with geometry alone, without visual descriptors.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2203.12979">Paper</a><a href="https://github.com/dvl-tum/gomatch">Code</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="text2pos" data-topic="match">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">CVPR</span></div>
+              <a class="thumb" href="https://text2pos.github.io"><img src="media/text2pos.jpg?v=2" alt="" loading="lazy"></a>
+              <div class="tl-body">
+                <h3>Text2Pos: Text-to-Point-Cloud Cross-Modal Localization</h3>
+                <p class="authors">Manuel Kolmet, <b>Qunjie Zhou</b>, Aljoša Ošep, Laura Leal-Taixé</p>
+                <p class="tagline">Localizes a position in a city-scale point cloud from a language description.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2203.15125">Paper</a><a href="https://text2pos.github.io">Project</a><a href="https://github.com/mako443/Text2Pos-CVPR2022">Code</a></p>
+              </div>
+            </li>
+          </ol>
+        </li>
+        <li class="tl-year" data-year="2021">
+          <div class="tl-yearlabel"><span>2021</span></div>
+          <ol class="tl-items">
+            <li class="tl-item" id="patch2pix" data-topic="match">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">CVPR</span></div>
+              <a class="thumb" href="https://arxiv.org/abs/2012.01909"><img src="media/patch2pix.jpg" alt="" loading="lazy"></a>
+              <div class="tl-body">
+                <h3>Patch2Pix: Epipolar-Guided Pixel-Level Correspondences</h3>
+                <p class="authors"><b>Qunjie Zhou</b>, Torsten Sattler, Laura Leal-Taixé</p>
+                <p class="tagline">Refines coarse patch matches into accurate pixel-level correspondences.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2012.01909">Paper</a><a href="https://github.com/GrumpyZhou/patch2pix">Code</a></p>
+              </div>
+            </li>
+            <li class="tl-item" id="comingdowntoearth" data-topic="match">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">CVPR</span></div>
+              <a class="thumb" href="https://arxiv.org/abs/2103.06818"><img src="media/comingdowntoearth.jpg?v=2" alt="" loading="lazy"></a>
+              <div class="tl-body">
+                <h3>Coming Down to Earth: Satellite-to-Street View Synthesis for Geo-Localization</h3>
+                <p class="authors">Aysim Toker, <b>Qunjie Zhou</b>, Maxim Maximov, Laura Leal-Taixé</p>
+                <p class="tagline">Synthesizes street views from satellite images to improve geo-localization.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/2103.06818">Paper</a><a href="https://github.com/aysim/comingdowntoearth">Code</a></p>
+              </div>
+            </li>
+          </ol>
+        </li>
+        <li class="tl-year" data-year="2020">
+          <div class="tl-yearlabel"><span>2020</span></div>
+          <ol class="tl-items">
+            <li class="tl-item" id="relapose" data-topic="match">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">ICRA</span></div>
+              <a class="thumb" href="https://arxiv.org/abs/1908.01293"><img src="media/relapose.jpg" alt="" loading="lazy"></a>
+              <div class="tl-body">
+                <h3>To Learn or Not to Learn: Visual Localization from Essential Matrices</h3>
+                <p class="authors"><b>Qunjie Zhou</b>, Torsten Sattler, Marc Pollefeys, Laura Leal-Taixé</p>
+                <p class="tagline">Where learning helps, and where it hurts, in relative-pose localization.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/1908.01293">Paper</a><a href="https://github.com/GrumpyZhou/visloc-relapose">Code</a></p>
+              </div>
+            </li>
+          </ol>
+        </li>
+        <li class="tl-year" data-year="2019">
+          <div class="tl-yearlabel"><span>2019</span></div>
+          <ol class="tl-items">
+            <li class="tl-item" id="apr" data-topic="match">
+              <div class="tl-node"><span class="tl-dot"></span><span class="tl-venue">CVPR</span></div>
+              <a class="thumb" href="https://arxiv.org/abs/1903.07504"><img src="media/apr.jpg?v=2" alt="" loading="lazy"></a>
+              <div class="tl-body">
+                <h3>Understanding the Limitations of CNN-Based Absolute Camera Pose Regression</h3>
+                <p class="authors">Torsten Sattler, <b>Qunjie Zhou</b>, Marc Pollefeys, Laura Leal-Taixé</p>
+                <p class="tagline">Shows absolute pose regression behaves more like image retrieval than 3D geometry.</p>
+                <p class="actions"><a href="https://arxiv.org/abs/1903.07504">Paper</a><a href="https://github.com/tsattler/understanding_apr">Code</a></p>
+              </div>
+            </li>
+          </ol>
+        </li>
+      </ol>
+    </section>
+
+    <footer>
+      <p>© <span id="year">2026</span> Qunjie Zhou</p>
+    </footer>
+  </main>
+  <script src="script.js?v=9" defer></script>
+</body>
+</html>
